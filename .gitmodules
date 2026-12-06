@@ -1,0 +1,3 @@
+[submodule "ecommerce_performance_lab_api"]
+	path = ecommerce_performance_lab_api
+	url = https://github.com/tiagotaq/ecommerce_performance_lab_api.git
