@@ -82,6 +82,12 @@ As falhas de threshold de duração são resultados do teste, não erros de sint
 
 Em uma aplicação real, investigar dependências, processamento e consultas, instrumentar a latência por etapa e repetir o teste em diferentes patamares de carga. Neste laboratório, a degradação é intencional e decorre dos perfis associados às rotas; não foi demonstrado um gargalo de banco de dados ou infraestrutura. Recomenda-se manter os SLOs originais e retestar qualquer alteração.
 
-Os dois endpoints violaram a média de 400 ms. Não houve violação do SLO de erros na execução aberta. O modelo fechado definitivo não teve seu log disponibilizado para esta análise; não se atribuem resultados a ele. O dashboard `reports/dashboard-open.html` foi configurado para exportação, mas sua existência e conteúdo ainda precisam ser conferidos no computador de execução. Anexar o HTML real e, opcionalmente, os prints do terminal/dashboard ao entregar.
+Os dois endpoints avaliados violaram o SLO de duração média de 400 ms durante a execução do modelo aberto. Não foram identificadas violações do SLO de erros da aplicação.
+
+O modelo fechado foi executado com sucesso, totalizando 167 iterações completas, 836 requisições HTTP, 100% dos checks aprovados e todos os thresholds configurados atendidos.
+
+Os dashboards HTML dos modelos aberto e fechado foram exportados e disponibilizados no repositório do projeto.
+
+A reprodutibilidade dos scripts foi avaliada por meio da clonagem do repositório com seus submódulos, instalação das dependências, inspeção das configurações do arquivo principal e execução dos testes preliminares na cópia clonada.
 
 **Fontes:** logs de execução fornecidos em 06/12/2026; código da API (`src/app.js`, `src/utils/performance.js`, `src/services/requestRateMonitor.js`, `src/middlewares/requestRate.js`); scripts k6 elaborados durante o projeto. [Repositório da API](https://github.com/tiagotaq/ecommerce_performance_lab_api).

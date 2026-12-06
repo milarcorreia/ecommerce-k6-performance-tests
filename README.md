@@ -170,6 +170,13 @@ Os testes foram realizados contra uma API de
 laboratório com degradação programada; os resultados
 não representam uma avaliação de um sistema de produção.
 
+## Entregáveis
+
+- [Relatório técnico de performance — PDF](docs/Relatorio_Tecnico_Performance_K6.pdf)
+- [Relatório de evidências — Markdown](docs/performance-findings.md)
+- [Dashboard do modelo aberto — HTML](reports/dashboard-open.html)
+- [Dashboard do modelo fechado — HTML](reports/dashboard-closed.html)
+
 ## Referências
 
 - [Documentação Grafana k6](https://grafana.com/docs/k6/latest/)
